@@ -1,0 +1,127 @@
+{
+  "results": [
+    {
+      "url": "http://127.0.0.1:8876/?variant=D&lang=vi#home",
+      "width": 1440,
+      "status": 200,
+      "csp": "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; frame-ancestors 'none'",
+      "robotsHeader": "noindex, nofollow",
+      "lang": "vi",
+      "title": "Meiko IoT — home · D · Internal mockup",
+      "h1": [
+        "Từ tín hiệu hiện trườngđến góc nhìntoàn hệ thống."
+      ],
+      "overflow": false,
+      "robots": "noindex,nofollow",
+      "mainChars": 3174
+    },
+    {
+      "url": "http://127.0.0.1:8876/?variant=D&lang=vi#applications",
+      "width": 1440,
+      "status": 200,
+      "csp": "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; frame-ancestors 'none'",
+      "robotsHeader": "noindex, nofollow",
+      "lang": "vi",
+      "title": "Meiko IoT — applications · D · Internal mockup",
+      "h1": [
+        "Hình dung bối cảnh.Làm rõ nhu cầu."
+      ],
+      "overflow": false,
+      "robots": "noindex,nofollow",
+      "mainChars": 3511
+    },
+    {
+      "url": "http://127.0.0.1:8876/?variant=D&lang=en#home",
+      "width": 1440,
+      "status": 200,
+      "csp": "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; frame-ancestors 'none'",
+      "robotsHeader": "noindex, nofollow",
+      "lang": "en",
+      "title": "Meiko IoT — home · D · Internal mockup",
+      "h1": [
+        "From field signalsto a whole-systemperspective."
+      ],
+      "overflow": false,
+      "robots": "noindex,nofollow",
+      "mainChars": 3309
+    },
+    {
+      "url": "http://127.0.0.1:8876/?variant=D&lang=en#applications",
+      "width": 1440,
+      "status": 200,
+      "csp": "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; frame-ancestors 'none'",
+      "robotsHeader": "noindex, nofollow",
+      "lang": "en",
+      "title": "Meiko IoT — applications · D · Internal mockup",
+      "h1": [
+        "Explore the context.Clarify the need."
+      ],
+      "overflow": false,
+      "robots": "noindex,nofollow",
+      "mainChars": 3625
+    },
+    {
+      "url": "http://127.0.0.1:8876/?variant=D&lang=vi#home",
+      "width": 390,
+      "status": 200,
+      "csp": "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; frame-ancestors 'none'",
+      "robotsHeader": "noindex, nofollow",
+      "lang": "vi",
+      "title": "Meiko IoT — home · D · Internal mockup",
+      "h1": [
+        "Từ tín hiệu hiện trườngđến góc nhìntoàn hệ thống."
+      ],
+      "overflow": false,
+      "robots": "noindex,nofollow",
+      "mainChars": 3174
+    },
+    {
+      "url": "http://127.0.0.1:8876/?variant=D&lang=vi#applications",
+      "width": 390,
+      "status": 200,
+      "csp": "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; frame-ancestors 'none'",
+      "robotsHeader": "noindex, nofollow",
+      "lang": "vi",
+      "title": "Meiko IoT — applications · D · Internal mockup",
+      "h1": [
+        "Hình dung bối cảnh.Làm rõ nhu cầu."
+      ],
+      "overflow": false,
+      "robots": "noindex,nofollow",
+      "mainChars": 3511
+    },
+    {
+      "url": "http://127.0.0.1:8876/?variant=D&lang=en#home",
+      "width": 390,
+      "status": 200,
+      "csp": "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; frame-ancestors 'none'",
+      "robotsHeader": "noindex, nofollow",
+      "lang": "en",
+      "title": "Meiko IoT — home · D · Internal mockup",
+      "h1": [
+        "From field signalsto a whole-systemperspective."
+      ],
+      "overflow": false,
+      "robots": "noindex,nofollow",
+      "mainChars": 3309
+    },
+    {
+      "url": "http://127.0.0.1:8876/?variant=D&lang=en#applications",
+      "width": 390,
+      "status": 200,
+      "csp": "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; frame-ancestors 'none'",
+      "robotsHeader": "noindex, nofollow",
+      "lang": "en",
+      "title": "Meiko IoT — applications · D · Internal mockup",
+      "h1": [
+        "Explore the context.Clarify the need."
+      ],
+      "overflow": false,
+      "robots": "noindex,nofollow",
+      "mainChars": 3625
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "failed": []
+}
