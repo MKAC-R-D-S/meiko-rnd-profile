@@ -2,13 +2,13 @@
 
 **KHÔNG MERGE khi chưa được chủ duyệt: merge = deploy Pages công khai**
 
-Baseline: `origin/main` at `5671288`. Worktree: `p0-live-audit`; branch: `fix/p0-live-audit`. This change is independent of PR #7 / mockup D. No merge, deployment, dependency installation, or real form submission was performed. One code-fix round; no additional code-fix round was needed.
+Baseline: `origin/main` at `5671288`. Worktree: `p0-live-audit`; branch: `fix/p0-live-audit`. This change is independent of PR #7 / mockup D. No merge, deployment, global dependency installation, or real form submission was performed. One code-fix round; no additional code-fix round was needed. The follow-up Jekyll check installed its bundle only in a temporary directory outside the repository, using Docker.
 
 Sources read: `AUDIT_FREEBUFF_DeepSeek.md`, `MEIKO_IOT_MARKETING_WEBSITE_MASTER_AUDIT.md`, `AUDIT_CODEX.md` in the owner's Meiko-Knowledge project folder. These reports are inputs, not approval to publish product claims. Findings below were checked against the current baseline code. `verified` describes repository/test evidence, `inferred` an interpretation, and `unknown` information requiring the owner. Current production HTTP responses were not retested; the PR does not claim a production fix before merge.
 
 | P0 | Status / evidence | Files changed | Risk / remaining decision |
 | --- | --- | --- | --- |
-| 1 — MESI Markdown | **verified, fixed in proposed build config**: tracked `products/mesi-v1/docs/mesi-v1.md` had no `_config.yml` exclusion; MESI JSON has no published document link. Exclude the whole docs directory. | `_config.yml` | The Markdown remains byte-for-byte at its original Git path on this branch, now outside the Pages build; no permanent deletion. Pages exclusion does not make this public Git repository or previously cached copies private. Actual Jekyll build NOT TESTED. |
+| 1 — MESI Markdown | **verified, fixed and Jekyll-tested**: tracked `products/mesi-v1/docs/mesi-v1.md` had no `_config.yml` exclusion; MESI JSON has no published document link. Exclude the whole docs directory. | `_config.yml` | The Markdown remains byte-for-byte at its original Git path on this branch, now outside the Pages build; no permanent deletion. Pages exclusion does not make this public Git repository or previously cached copies private. Actual Jekyll comparison confirms both raw Markdown and generated HTML are excluded; see below. |
 | 2 — IOTPLC public | **verified conflict; publication permission unknown; unchanged**: `.gitignore:49-53` says internal/unreleased but explicitly retains `index.html`; `_data/products/iotplc-a02.json`, catalogue, sitemap and assets expose it. **inferred**: ignore comments alone cannot establish publication approval. | None for publication (the form now correctly accepts its existing CTA). | Owner must confirm whether it is approved for publication. Do not remove it without that answer. |
 | 3 — 5/10 presets | **verified, fixed**: baseline options reject `TingBox Pro`, `Tool / JIG ICT & FCT`, `MGLB-V1`, `MGSP-V1`, `IOTPLC-A02`. Options now derive from existing product JSON + legacy BiPAP data; retain `Sensor IoT`. Short names from existing homepage/shared URLs resolve to their canonical repo names. | `scripts/build-home.mjs`, `index.html`, `assets/home.js` | Uses existing names only; no invented specifications. No real email delivery tested. Stable product IDs across the entire website remain a possible later improvement. |
 | 4 — BiPAP 404 | **verified, fixed**: the page itself exists; the missing resource is JS-injected `product-road.css`. Remove that injection; existing `product-shell.css` already styles the page. Also fix its stale home `#projects` anchor to `#products`. | `products/shared/product-shell.js`, `products/bipap/index.html`, `docs/website-maintenance.md` | Preserves the existing legacy styling; this does not redesign BiPAP. Browser confirms CSS 200 and no local resource failures on tested pages. |
@@ -78,7 +78,7 @@ The complete inventory lists every retained asset and its references. In particu
 ## Verification and limits
 
 - PASS: `node scripts/build-home.mjs`; homepage diff changes only form options. `node scripts/build-products.mjs` validates all referenced product images/documents and produces no additional changes to generated product pages/catalogue/sitemap.
-- **Jekyll build: NOT TESTED**. No Jekyll executable or installed Jekyll gem was available. No dependencies were installed. Static preview uses a filtered copy of tracked public files, honoring explicit `_config.yml` excludes and default hidden/underscore paths; it is not proof of Jekyll's build behavior.
+- **Jekyll build: PASS** for main and PR #8 using isolated `github-pages` 232 / Jekyll 3.10.0; see the artifact comparison below. The earlier filtered static preview was followed by a real Jekyll build and browser smoke check of its output.
 - PASS with one existing finding: parse `href/src/poster/object data` across **14 HTML pages / 517 internal references**, including fragments: **0 missing files or excluded targets**. One pre-existing broken fragment remains outside this P0 scope: `products/mgaw-v1/catalogue/MEIKO-AUTOMATION_MGAW-V1_Catalogue_VI.html` → `../index.html#projects`. Confirmed also present at baseline; no new broken link was introduced.
 - PASS in browser on a temporary loopback-only static server: **14 query presets** (11 products + retained generic category + 2 short-name aliases), unknown preset stays general, both homepage short-name tile clicks, **11 catalogue consultation links**, and selection retained during VI/EN/JA changes. No submit was clicked and no form email was sent.
 - PASS: view homepage form at 390 px and BiPAP at 390/1440 px; inspect screenshots. Both tested mobile pages have `scrollWidth = innerWidth = 390`. BiPAP loads only its existing shell CSS, has correct `#products` backlink and `?product=BiPAP#contact` CTA. No JS page errors or local resource errors during this runtime suite. PDF embed presence was viewed; PDF rendering in the browser was not validated.
@@ -86,9 +86,53 @@ The complete inventory lists every retained asset and its references. In particu
 - PASS: removed images have no full-repository reference before deletion, including case-insensitive recheck; existing product source/provenance images and IOTPLC assets remain. Full inventory records baseline SHA-256 hashes, bytes and references.
 - Browser screenshots and local verification outputs are under `.scratch/p0-live-audit/`, ignored and not part of the public build. No full visual regression, Safari/Firefox check, real EmailJS delivery, or cache/CDN purge was performed.
 
+## Jekyll / GitHub Pages artifact comparison — PASS
+
+Checked on 2026-12-21 against main `567128827c5ce8366f3a1e3faf8d34a1b92b0902` and PR content `9932bc6f70cb8f3d245a4a61295e7765776d0ded`. The Pages API reports legacy build mode, branch `main`, source path `/`. Both source snapshots were exported with `git archive`; the checkout and `main` were not changed. This follow-up edits only this excluded audit document, so it does not change the verified publish output.
+
+Environment: Docker `ruby:3.3.4-bookworm` on Linux arm64, digest `sha256:d4233f4242ea25346f157709bb8417c615e7478468e2699c8e86a4e1f0156de8`; Ruby 3.3.4, Bundler 2.5.11, `github-pages` 232, Jekyll 3.10.0, Nokogiri 1.16.7. Versions match the [GitHub Pages dependency table](https://pages.github.com/versions/). The bundle, lockfile, configuration overlay, source exports and both output directories are outside the repo in the task's temporary directory. No host/global gems were installed and no credentials were passed into Docker. `Gemfile.lock` SHA-256: `a31591b9622d690591c0c11feba64036a781ad0c66244eeebbdf4a17a77f4386`.
+
+Temporary Gemfile:
+
+```ruby
+source "https://rubygems.org"
+gem "github-pages", "= 232", group: :jekyll_plugins
+gem "nokogiri", "= 1.16.7"
+```
+
+Both runs use `JEKYLL_ENV=production`, `PAGES_ENV=production`, `PAGES_REPO_NWO=MKAC-R-D-S/meiko-rnd-profile`, and `JEKYLL_BUILD_REVISION` set to the respective commit. `BUNDLE_GEMFILE=/audit/Gemfile`, `BUNDLE_PATH=/audit/vendor/bundle` and `BUNDLE_APP_CONFIG=/audit/bundle-config` keep dependencies isolated. `/audit/hosting.yml` adds only `url: https://mkac-r-d-s.github.io` and `baseurl: /meiko-rnd-profile`; each source's `_config.yml` remains unchanged. The GitHub Pages hooks were explicitly confirmed active for both sites: `safe: true`, production environment, all 10 default Pages plugins, default Primer theme, Kramdown and Rouge. This checks Pages gem configuration as well as Jekyll file exclusion, rather than plain Jekyll defaults alone.
+
+Inside the Docker environment, the successful build commands were:
+
+```sh
+bundle exec jekyll build --source /audit/main-src --destination /audit/main-site --config /audit/main-src/_config.yml,/audit/hosting.yml --trace
+bundle exec jekyll build --source /audit/branch-src --destination /audit/branch-site --config /audit/branch-src/_config.yml,/audit/hosting.yml --trace
+```
+
+Both commands exited **0**. Every output file was inventoried with byte size and SHA-256, then the manifests were compared:
+
+| Metric | main | PR #8 |
+| --- | ---: | ---: |
+| Output files | 124 | 103 |
+| Uncompressed output bytes | 63,139,166 | 43,624,311 |
+| HTML pages | 15 | 14 |
+| Internal HTML references checked, including same-origin canonical links and fragments | 532 | 529 |
+| Missing file targets | 0 | 0 |
+| Broken fragments | 2 | 1 |
+
+The branch removes exactly **21 output files**: the **19 images / 19,498,264 bytes** listed in the inventory, plus `products/mesi-v1/docs/mesi-v1.md` (6,026 bytes) and the Pages-generated `products/mesi-v1/docs/mesi-v1.html` (10,654 bytes). The entire MESI docs output directory is absent. Source Markdown remains byte-for-byte identical in the two source exports. This confirms the actual Pages plugins would publish both Markdown and HTML on main, and the new exclusion blocks both.
+
+There are **0 added files, 0 unexpected missing files, 99 byte-identical retained files, and 4 changed files**: `assets/home.js`, `index.html`, `products/bipap/index.html`, `products/shared/product-shell.js`. Those four match the intentional PR edits. The total uncompressed output reduction is **19,514,855 bytes**, including removed MESI outputs and the net size change of the four edited files; this is not a page-load/bandwidth benchmark. The audit report, inventory, scripts and other excluded docs do not appear in output. IOTPLC remains present as requested.
+
+Full-path, URL-encoded-path, basename and encoded-basename searches, case-insensitively across all textual build output (HTML/CSS/JS/MJS/SVG/JSON/XML/text/Markdown/YAML), find **0 references to any of the 19 removed images**. All 11 product names from the repo have matching rendered form options; the existing generic category and short-name compatibility code are also present. BiPAP HTML, existing shell CSS, PDF catalogue and consultation path are retained; the missing `product-road.css` injection is absent. HTML reference checks find no missing file or new broken fragment. The pre-existing MGAW catalogue → `../index.html#projects` fragment remains; BiPAP's former `../../index.html#projects` fragment is fixed.
+
+The real branch artifact was served temporarily on loopback under `/meiko-rnd-profile/`. Browser checks passed for **all 14 presets** (11 products, generic Sensor IoT, two old short names), with **0 JavaScript page errors and 0 failed local resource requests** during those page loads. BiPAP loads its shell stylesheet, points home to `#products`, and routes consultation to `?product=BiPAP#contact`. Explicit checks return 404 for both excluded MESI document URLs and a removed-image sample. No form was submitted.
+
+Warnings and limits: final builds have no fatal/build errors. The default metadata plugin warns that no GitHub API authentication was supplied, and Faraday prints an optional retry-middleware notice; neither stops a build. An initial harness invocation used unsupported Jekyll 3 `--url` and was corrected to the external config overlay; a Git-revision lookup diagnostic from archived snapshots was removed by supplying `JEKYLL_BUILD_REVISION`. Neither required website changes. The environment uses the Pages gem/version set and production configuration, but is not a hosted GitHub Pages runner or a deployment; authenticated GitHub metadata fields and production/CDN behavior were not validated. Local manifests, final logs, effective configs, lockfile and comparison script are saved under `.scratch/p0-live-audit/jekyll/` (ignored); the dependency bundle and source/output snapshots remain in the temporary directory outside the repo.
+
 ## Questions for the owner (blocking merge approval)
 
 1. Is IOTPLC-A02 approved for public publication? If internal, approve removal from Pages, catalogue, sitemap, related links and public image assets as a separate explicit decision; this PR leaves them available.
 2. Supply the approved Company Profile March 2026 source (or another approved record), scope and publication permission for 2019 founded / 170 company-wide employees / 14 EMS SMT lines. Proposal: retain numbers until reviewed as requested; if evidence cannot be supplied, approve hiding the entire facts block rather than substituting invented numbers.
 3. Review the inventory's retained source/provenance-only assets before any further removal. Confirm whether the legacy MGAW catalogue and its referenced generated imagery remain approved for publication.
-4. Review the proposed changes and arrange an actual Jekyll/Pages artifact check before authorizing merge. Merge is the public deployment gate.
+4. Review the proposed changes and the completed local Pages/Jekyll artifact comparison before authorizing merge. The technical build check has passed; publication/content approval is still required. Merge is the public deployment gate.
