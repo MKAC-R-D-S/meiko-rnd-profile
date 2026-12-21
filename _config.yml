@@ -14,3 +14,5 @@ exclude:
   - node_modules
   - PRODUCT.md
   - DESIGN.md
+  # Retain the MESI source document in Git, outside the Pages output.
+  - products/mesi-v1/docs

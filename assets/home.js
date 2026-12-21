@@ -72,11 +72,14 @@ document.addEventListener('keydown', e => {
 
 if (form) {
  const product = form.elements.product;
- const preset = new URLSearchParams(location.search).get('product');
+ // Homepage tiles and previously shared URLs still use these short names.
+ const aliases = {'TingBox':'TingBox Pro','Tool / JIG':'Tool / JIG ICT & FCT'};
+ const productName = name => aliases[name] || name;
+ const preset = productName(new URLSearchParams(location.search).get('product'));
  if ([...product.options].some(o => o.value === preset)) product.value = preset;
  document.querySelectorAll('[data-product]').forEach(a => a.addEventListener('click', e => {
   e.preventDefault();
-  product.value = a.dataset.product;
+  product.value = productName(a.dataset.product);
   const query = new URLSearchParams(location.search);
   query.set('product', product.value);
   history.replaceState(null, '', `?${query}#contact`);

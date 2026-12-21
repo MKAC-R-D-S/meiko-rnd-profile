@@ -2,7 +2,7 @@
 // Run: node scripts/build-home.mjs
 // Direction: Premium Industrial Technology, Advanced Engineering Showcase (dark cinematic hero,
 // clean premium capabilities and products, industrial-intelligence solutions diagram).
-import {writeFileSync} from 'node:fs';
+import {writeFileSync,readFileSync,readdirSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 import {resolve,dirname} from 'node:path';
 import {text} from '../assets/home-copy.mjs';
@@ -95,7 +95,14 @@ const applications = `<section class="chapter darkest" id="applications" aria-la
 </div></section>`;
 
 /* ---------- 05 contact ---------- */
-const opts = ['MESI-V1','MGAW-V1','MGWI-V1','MTSI-V1','Modbus reader','Sensor IoT','TingBox','BiPAP','Tool / JIG'];
+// Use the same product names as catalogue/detail consultation links.
+const dataDir = resolve(root,'_data/products');
+const productNames = readdirSync(dataDir).filter(f => f.endsWith('.json') && !f.startsWith('_'))
+ .map(f => JSON.parse(readFileSync(resolve(dataDir,f),'utf8')).name);
+const legacyNames = JSON.parse(readFileSync(resolve(dataDir,'_legacy.json'),'utf8')).map(p => p.name);
+// Retain the existing generic enquiry category for older links.
+const opts = [...new Set([...productNames,...legacyNames,'Sensor IoT'])];
+const escapeOption = s => s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 const field = (key,name,type='text',extra='') => `<label><span data-t="${key}">${text(key)}</span><input type="${type}" name="${name}" ${extra}></label>`;
 const contact = `<section class="chapter light" id="contact" aria-labelledby="contact-title"><div class="wrap contact-layout">
 <div class="contact-copy"><h2 id="contact-title" data-t="contactHead2">${text('contactHead2')}</h2><p class="lead" data-t="contactDesc">${text('contactDesc')}</p>
@@ -103,7 +110,7 @@ const contact = `<section class="chapter light" id="contact" aria-labelledby="co
 <form id="contact-form" novalidate><div class="form-row">${field('name','name','text','autocomplete="name" required maxlength="120"')}${field('company','company','text','autocomplete="organization" required maxlength="180"')}</div>
 <div class="form-row"><label><span>Email</span><input type="email" name="email" autocomplete="email" maxlength="254" aria-describedby="contact-hint"></label>${field('phone','phone','tel','autocomplete="tel" maxlength="40" aria-describedby="contact-hint"')}</div>
 <p id="contact-hint" class="form-hint" data-t="contactHint">${text('contactHint')}</p>
-<label><span data-t="productLabel">${text('productLabel')}</span><select name="product" id="contact-product"><option value="" data-t="general">${text('general')}</option>${opts.map(o=>`<option>${o}</option>`).join('')}</select></label>
+<label><span data-t="productLabel">${text('productLabel')}</span><select name="product" id="contact-product"><option value="" data-t="general">${text('general')}</option>${opts.map(o=>`<option>${escapeOption(o)}</option>`).join('')}</select></label>
 <label><span data-t="needs">${text('needs')}</span><textarea name="message" rows="4" required maxlength="5000"></textarea></label>
 <p class="form-hint" data-t="privacy">${text('privacy')}</p><button class="btn btn-signal" type="submit" data-t="send">${text('send')}</button><p id="form-status" role="status" aria-live="polite"></p></form>
 </div></section>`;
