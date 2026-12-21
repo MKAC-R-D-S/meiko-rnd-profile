@@ -1,0 +1,90 @@
+[
+  {
+    "width": 1440,
+    "lang": "vi",
+    "filtered": [
+      "MESI-V1"
+    ],
+    "dialogVisible": true,
+    "dialogClosed": true,
+    "context": "mesi",
+    "intent": "demo",
+    "rejectsEmpty": true,
+    "success": "Thao tác mô phỏng đã hoàn tất.\nKhông có yêu cầu, email hoặc dữ liệu nào được gửi hay lưu.\nBắt đầu yêu cầu mới",
+    "requestsDuringSubmit": [],
+    "storage": {
+      "local": 0,
+      "session": 0
+    },
+    "menu": null,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "lang": "en",
+    "filtered": [
+      "MESI-V1"
+    ],
+    "dialogVisible": true,
+    "dialogClosed": true,
+    "context": "mesi",
+    "intent": "demo",
+    "rejectsEmpty": true,
+    "success": "The simulated action is complete.\nNo enquiry, email or data was sent or stored.\nStart a new enquiry",
+    "requestsDuringSubmit": [],
+    "storage": {
+      "local": 0,
+      "session": 0
+    },
+    "menu": null,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "lang": "vi",
+    "filtered": [
+      "MESI-V1"
+    ],
+    "dialogVisible": true,
+    "dialogClosed": true,
+    "context": "mesi",
+    "intent": "demo",
+    "rejectsEmpty": true,
+    "success": "Thao tác mô phỏng đã hoàn tất.\nKhông có yêu cầu, email hoặc dữ liệu nào được gửi hay lưu.\nBắt đầu yêu cầu mới",
+    "requestsDuringSubmit": [],
+    "storage": {
+      "local": 0,
+      "session": 0
+    },
+    "menu": {
+      "opened": true,
+      "closed": true,
+      "hash": "#products"
+    },
+    "errors": []
+  },
+  {
+    "width": 390,
+    "lang": "en",
+    "filtered": [
+      "MESI-V1"
+    ],
+    "dialogVisible": true,
+    "dialogClosed": true,
+    "context": "mesi",
+    "intent": "demo",
+    "rejectsEmpty": true,
+    "success": "The simulated action is complete.\nNo enquiry, email or data was sent or stored.\nStart a new enquiry",
+    "requestsDuringSubmit": [],
+    "storage": {
+      "local": 0,
+      "session": 0
+    },
+    "menu": {
+      "opened": true,
+      "closed": true,
+      "hash": "#products"
+    },
+    "errors": []
+  }
+]
