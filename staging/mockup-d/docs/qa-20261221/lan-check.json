@@ -1,0 +1,103 @@
+{
+  "url": "http://192.168.10.99:8765",
+  "results": [
+    {
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "robots": "noindex, nofollow",
+      "csp": "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    {
+      "method": "HEAD",
+      "path": "/",
+      "status": 200,
+      "robots": "noindex, nofollow",
+      "csp": "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    {
+      "method": "GET",
+      "path": "/assets/logo.png",
+      "status": 200,
+      "robots": "noindex, nofollow",
+      "csp": "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    {
+      "method": "GET",
+      "path": "/docs/STAGING-VERIFICATION.md",
+      "status": 404,
+      "robots": "noindex, nofollow",
+      "csp": "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    {
+      "method": "GET",
+      "path": "/serve.py",
+      "status": 404,
+      "robots": "noindex, nofollow",
+      "csp": "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    {
+      "method": "GET",
+      "path": "/_config.yml",
+      "status": 404,
+      "robots": "noindex, nofollow",
+      "csp": "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    {
+      "method": "GET",
+      "path": "/MEIKO_IOT_MARKETING_FOUNDATION/",
+      "status": 404,
+      "robots": "noindex, nofollow",
+      "csp": "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    {
+      "method": "GET",
+      "path": "/AUDIT_FREEBUFF_DeepSeek.md",
+      "status": 404,
+      "robots": "noindex, nofollow",
+      "csp": "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    {
+      "method": "GET",
+      "path": "/../docs/README.md",
+      "status": 404,
+      "robots": "noindex, nofollow",
+      "csp": "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    {
+      "method": "GET",
+      "path": "/%2e%2e/%2e%2e/_config.yml",
+      "status": 404,
+      "robots": "noindex, nofollow",
+      "csp": "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    {
+      "method": "GET",
+      "path": "/assets/",
+      "status": 404,
+      "robots": "noindex, nofollow",
+      "csp": "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    {
+      "method": "POST",
+      "path": "/",
+      "status": 501,
+      "robots": "noindex, nofollow",
+      "csp": "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    {
+      "method": "PUT",
+      "path": "/test.txt",
+      "status": 501,
+      "robots": "noindex, nofollow",
+      "csp": "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; frame-ancestors 'none'"
+    },
+    {
+      "method": "DELETE",
+      "path": "/index.html",
+      "status": 501,
+      "robots": "noindex, nofollow",
+      "csp": "default-src 'self'; img-src 'self' data:; script-src 'self'; style-src 'self'; connect-src 'none'; form-action 'none'; frame-ancestors 'none'"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-21T09:36:19.262Z",
+  "browser": "159.0.8154.108",
+  "versions": {
+    "playwright": "1.66.1",
+    "axe-core": "4.14.1",
+    "lighthouse": "13.9.1"
+  },
+  "runs": 144,
+  "routes": [
+    "home",
+    "products",
+    "solutions",
+    "applications",
+    "capabilities",
+    "library",
+    "company",
+    "contact",
+    "product/mesi-v1",
+    "library/mesi-v1",
+    "contact/mesi-v1",
+    "contact/mesi-v1/demo",
+    "product/mgwi-v1",
+    "library/mgwi-v1",
+    "contact/mgwi-v1",
+    "contact/mgwi-v1/demo",
+    "product/mgaw-v1",
+    "library/mgaw-v1",
+    "contact/mgaw-v1",
+    "contact/mgaw-v1/demo",
+    "solution/signals",
+    "solution/alerts",
+    "contact/support",
+    "contact/capabilities/demo",
+    "cap-platform",
+    "cap-cloud",
+    "cap-ai",
+    "cap-end-to-end",
+    "contact/solution-signals",
+    "contact/solution-alerts",
+    "contact/capabilities",
+    "contact/mesi-v1/support/doc-mesi-source",
+    "contact/mgwi-v1/support/doc-mgwi-spec",
+    "contact/mgaw-v1/support/doc-mgaw-catalogue",
+    "contact/solution-signals/demo",
+    "contact/solution-alerts/demo"
+  ],
+  "violationRuleInstancesByImpact": {
+    "serious": 214,
+    "moderate": 144
+  },
+  "violationRuleInstancesById": {
+    "color-contrast": 44,
+    "label-content-name-mismatch": 144,
+    "region": 144,
+    "link-in-text-block": 16,
+    "scrollable-region-focusable": 10
+  },
+  "affectedNodeInstances": 638,
+  "errors": [
+    {
+      "url": "http://127.0.0.1:8876/?variant=D&lang=vi#home",
+      "message": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    }
+  ],
+  "warnings": [],
+  "anchors": [
+    {
+      "width": 1440,
+      "lang": "vi",
+      "kind": "skip",
+      "hash": "#main",
+      "h1": [
+        "Trang chưa có trong bản xem."
+      ],
+      "focus": "main"
+    },
+    {
+      "width": 1440,
+      "lang": "en",
+      "kind": "skip",
+      "hash": "#main",
+      "h1": [
+        "This page is not in the preview."
+      ],
+      "focus": "main"
+    },
+    {
+      "width": 390,
+      "lang": "vi",
+      "kind": "skip",
+      "hash": "#main",
+      "h1": [
+        "Trang chưa có trong bản xem."
+      ],
+      "focus": "main"
+    },
+    {
+      "width": 390,
+      "lang": "en",
+      "kind": "skip",
+      "hash": "#main",
+      "h1": [
+        "This page is not in the preview."
+      ],
+      "focus": "main"
+    }
+  ],
+  "externalLinks": [
+    {
+      "url": "https://meiko-auto.vn/",
+      "status": 200,
+      "urlAfterRedirect": "https://meiko-auto.vn/"
+    }
+  ]
+}

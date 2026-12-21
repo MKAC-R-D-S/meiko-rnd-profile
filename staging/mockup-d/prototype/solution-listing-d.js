@@ -7,7 +7,7 @@ function solutionListingD() {
       <div class="sl-solution-head">
         <div><span class="sl-kicker">${number} / ${tx('BÀI TOÁN VẬN HÀNH','OPERATIONAL NEED','運用課題')}</span>
           <h2 id="sl-${id}-title">${title}</h2><p class="sl-intro">${intro}</p></div>
-        <a class="sl-open" href="#solution/${id}" aria-label="${tx('Tìm hiểu giải pháp: ','Explore solution: ','ソリューションを見る: ')}${title}">${tx('Khám phá giải pháp','Explore solution','詳しく見る')} <span aria-hidden="true">↗</span></a>
+        <a class="sl-open" href="#solution/${id}">${tx('Khám phá giải pháp','Explore solution','詳しく見る')} <span aria-hidden="true">↗</span></a>
       </div>
       <div class="sl-solution-grid">
         <div class="sl-diagram" role="img" aria-label="${flow.map(x=>x.label).join(' → ')}">
@@ -76,7 +76,7 @@ function solutionListingD() {
       ['Cloud',tx('Mô hình triển khai, dữ liệu và trách nhiệm vận hành cần trao đổi.','Discuss deployment, data and operating responsibilities.','導入方式、データ、運用責任を相談。')],
       ['AI',tx('Bài toán, đầu vào, đầu ra và cách đánh giá cần xác định.','Define the use case, inputs, outputs and evaluation.','用途、入力、出力、評価方法を確認。')],
       ['End-to-end',tx('Làm rõ phạm vi và trách nhiệm giữa Meiko, khách hàng và bên liên quan.','Clarify scope and responsibilities across Meiko, the customer and other parties.','Meiko、顧客、関係者間の範囲と責任を整理。')]
-    ].map(([name,body],i)=>`<a href="#capabilities" class="sl-cap" aria-label="${name} — ${tx('Tìm hiểu năng lực','Explore capabilities','能力を見る')}"><span>0${i+1}</span><b>${name}</b><p>${body}</p><small>${tx('Xem phạm vi năng lực','Explore capabilities','能力範囲を見る')} ↗</small></a>`).join('')}</div>
+    ].map(([name,body],i)=>`<a href="#capabilities" class="sl-cap"><span>0${i+1}</span><b>${name}</b><p>${body}</p><small>${tx('Xem phạm vi năng lực','Explore capabilities','能力範囲を見る')} ↗</small></a>`).join('')}</div>
       <p class="sl-boundary">${tx('Định hướng O05 bao gồm cả bốn mảng; trang này không khẳng định hệ thống cụ thể đã vận hành hoặc bàn giao. Cloud và AI được xem xét khi phù hợp, không mặc định là bắt buộc.','O05 includes all four areas; this page does not claim that a specific system is operational or delivered. Cloud and AI are considered where relevant, not assumed as mandatory.','O05は4領域を含みますが、特定システムの稼働・提供を示すものではありません。CloudやAIは必要に応じて検討し、必須とはしません。')}</p>
     </section>
 
