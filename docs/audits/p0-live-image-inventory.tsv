@@ -1,0 +1,88 @@
+path	bytes	sha256_at_5671288	action	references_before_change
+assets/Logo_Meiko.png	160775	08d57907ef467c2d04867f617b73c61939942f42959f3c0426d0c48d70b16689	retained_referenced	docs/homepage-image-provenance.md
+assets/home/bipap-studio.jpg	129608	00438b7039ffc41840671d0dc25c24d1f1b0c582dd24eb8002acd7924e71146c	retained_referenced	_data/products/_legacy.json; docs/homepage-image-provenance.md; index.html; products/index.html; scripts/build-home.mjs
+assets/home/bipap.jpg	79765	d1d857890453d4fe25b2f2eedc374f5e3370cd15fb914ac08dbba540940cc190	retained_referenced	docs/homepage-image-provenance.md
+assets/home/jig-studio.jpg	72044	42fd1c5dd6117b0e6ac6bcd3d8c763d5d82e763f25588388565af54455767b2b	retained_referenced	_data/products/tool-jig.json; docs/homepage-image-provenance.md; index.html; products/index.html; products/iotplc-a02/index.html; products/tingbox/index.html; products/tool-jig/index.html; scripts/build-home.mjs
+assets/home/logo-meiko.png	35633	a6585aceb70592060524b29088721d78acf60c3dc2c40c524c01a3f37d3d3dad	retained_referenced	docs/homepage-image-provenance.md; index.html; products/index.html; products/iotplc-a02/index.html; products/mesi-v1/index.html; products/mgaw-v1/index.html; products/mglb-v1/index.html; products/mgsp-v1/index.html; products/mgwi-v1/index.html; products/modbus-reader/index.html; products/mtsi-v1/index.html; products/tingbox/index.html; products/tool-jig/index.html; scripts/build-home.mjs; scripts/build-products.mjs
+assets/home/mesi-studio.jpg	196229	cfc54b527afb6432c76a76655f933a0c1ccf4f535d6a90c331f9055eb1708453	retained_referenced	_data/products/mesi-v1.json; docs/homepage-image-provenance.md; index.html; products/index.html; products/mesi-v1/index.html; products/modbus-reader/index.html; products/mtsi-v1/index.html; scripts/build-home.mjs
+assets/home/mesi-v1.jpg	140629	a0ec97c0d4c119120a1ec7348a17f8b26c6d5a3429661d979a86e14c38c82316	retained_referenced	docs/homepage-image-provenance.md
+assets/home/pcb-board.jpg	208683	28800b817b67d8c3002edf6627c26e7451e51952bd5240bc3750cd9661847399	retained_referenced	docs/homepage-image-provenance.md; index.html; scripts/build-home.mjs
+assets/home/pcb-mgwi-v1.jpg	161353	8606e455066c35216d737c1ceedc85c95ca5ff963c33b176b18c70bc9e538e31	retained_referenced	docs/homepage-image-provenance.md
+assets/home/site-alert-tower.jpg	39238	cb923747b8d2a4db24469112e40bcc3ecab18225193f353b4478acdb8034d5c5	retained_referenced	_data/products/mgaw-v1.json; docs/homepage-image-provenance.md; index.html; products/mgaw-v1/index.html; scripts/build-home.mjs
+assets/home/site-gateway.jpg	60164	d70eff49bd61436be2bc7c5cfe2f1138789983713352a4c8bc4d1bf0cb0622df	retained_referenced	_data/products/mgwi-v1.json; docs/homepage-image-provenance.md; index.html; products/mgwi-v1/index.html; scripts/build-home.mjs
+assets/home/tingbox-body.jpg	63426	2014694890c47b84105cec9b9c6c5a5bd28bb33718b13a2ff501bb2d36e96888	retained_referenced	_data/products/tingbox.json; docs/homepage-image-provenance.md; index.html; products/index.html; products/iotplc-a02/index.html; products/tingbox/index.html; products/tool-jig/index.html; scripts/build-home.mjs
+assets/home/tingbox-studio.jpg	132161	0f80040a9cec9f26843ff9ec39d338d3966e9b15192ef335ccfec55c26a29af2	retained_referenced	docs/homepage-image-provenance.md
+assets/home/tingbox.jpg	88446	469da9fadb106d13971272f1703ced536f2ffa03df21daa97409025a46355474	retained_referenced	docs/homepage-image-provenance.md
+assets/meiko-logo.png	8730	d82588ed7419e4f0b5d0e124458507b680dc7fe1c996b023cae62299da1821af	retained_referenced	index.html; products/bipap/index.html; products/index.html; products/iotplc-a02/index.html; products/mesi-v1/index.html; products/mgaw-v1/index.html; products/mglb-v1/index.html; products/mgsp-v1/index.html; products/mgwi-v1/index.html; products/modbus-reader/index.html; products/mtsi-v1/index.html; products/tingbox/index.html; products/tool-jig/index.html; scripts/build-home.mjs; scripts/build-products.mjs; scripts/build-site.mjs; sw.js
+assets/products/ai-mesi-v1-cabinet.jpg	247573	ca6d711e1a04a808c89fa5f4307dd244ebb7a4e9a1578030fe799a0382926bcb	retained_referenced	_data/products/mesi-v1.json; products/mesi-v1/index.html
+assets/products/ai-mgaw-v1-alert.jpg	176502	3cd7c6f49b83457901738a0f78cd30851f987fd6700f6dad942215c10893b649	retained_referenced	_data/products/mgaw-v1.json; products/mgaw-v1/index.html
+assets/products/ai-mgwi-v1-gateway.jpg	198378	ea0a0f95d3bd4d85e7b22bac21e273a565c90b9b0c4a979ebb62cc3708399a40	retained_referenced	_data/products/mgwi-v1.json; products/mgwi-v1/index.html
+assets/products/ai-mtsi-v1-line.jpg	182423	4710d106b126293f44fb9a5906bb5e35e7031d089515acfac27648c001dca064	retained_referenced	_data/products/mtsi-v1.json; products/mtsi-v1/index.html
+assets/products/iotplc-a02-3quarter.jpg	145720	0859db43f8cbabfc41d11758dfbc28530f988e777bb8d6bf7144359816b76f03	retained_referenced	_data/products/iotplc-a02.json; products/index.html; products/iotplc-a02/index.html; products/tingbox/index.html; products/tool-jig/index.html
+assets/products/iotplc-a02-application-concept.jpg	99149	6a181105aa7550824e0f529e560326b54acc7617d6f70a32418fb35f025c7d6d	retained_referenced	_data/products/iotplc-a02.json; products/iotplc-a02/index.html
+assets/products/iotplc-a02-block-diagram.jpg	125900	1066e1d664fcb7ea57257a08b17c3f04ba86036760494d1ad32f62ca92a3f4e8	retained_referenced	_data/products/iotplc-a02.json; products/iotplc-a02/index.html
+assets/products/iotplc-a02-bottom.jpg	152422	2de30b1e34209e63c046b6421558b51e52bb91a6bdda7b54b9b7620241a6b352	retained_referenced	_data/products/iotplc-a02.json; products/iotplc-a02/index.html
+assets/products/iotplc-a02-connectors.jpg	155846	e5121fa34a11be06e54d1461884c7d570dd58e1db02e1f01d5abe36b98c53d90	retained_referenced	_data/products/iotplc-a02.json; products/iotplc-a02/index.html
+assets/products/iotplc-a02-mcu-only.jpg	39843	f4c4a03a3ac59afe8e8aadb2d19bb22a6bf012719a6c6d2255d274c2475a90c1	retained_referenced	_data/products/iotplc-a02.json; products/iotplc-a02/index.html
+assets/products/iotplc-a02-sample-v1.0.0.jpg	253167	5401d6562f8375ec369bc114caf530c4555972fd002192dfb55f9e54c283f85a	retained_referenced	_data/products/iotplc-a02.json; products/iotplc-a02/index.html
+assets/products/iotplc-a02-top.jpg	274444	4138ab40724d2c329ffbc6d4446d4a43570e3008193aa80321a142a904bfc109	retained_referenced	_data/products/iotplc-a02.json; products/iotplc-a02/index.html
+assets/products/mesi-v1-cad.jpg	140352	d2d4a9b0151a3b00c930d26ef5ed26a20f0474beed0db1581f5fb8c6d2a1313f	retained_referenced	_data/products/mesi-v1.json; products/mesi-v1/index.html
+assets/products/mesi-v1-install.jpg	149659	db17ba07a4f658e5299488fcdfa6bff4da7e59ba7cc7b98e0e29be24a091e692	retained_referenced	_data/products/mesi-v1.json; products/mesi-v1/index.html
+assets/products/mesi-v1-system.svg	2502	31f28971e515c1a78bb770dc8ff52c454746d59aa162527359ffbce59b8a12bf	retained_referenced	_data/products/mesi-v1.json; products/mesi-v1/index.html
+assets/products/mgaw-v1-kits.jpg	179283	7c8ac3d1fb4a9dc077a34c39eeb4a3b7641166558bbcd7430c75d05c55ce868c	retained_referenced	_data/products/mgaw-v1.json; products/index.html; products/mgaw-v1/index.html; products/mglb-v1/index.html; products/mgsp-v1/index.html; products/mgwi-v1/index.html
+assets/products/mgaw-v1-system.svg	2385	8da6065f68f4e0275844b4ae227c70dceb467386de360cf526371b8ca8853796	retained_referenced	_data/products/mgaw-v1.json; products/mgaw-v1/index.html
+assets/products/mglb-v1-kit.jpg	152840	e5946dcab08675aceb929e0d72ca9b0b8115a029d84676b5af9a71cce9e83d49	retained_referenced	_data/products/mglb-v1.json; products/index.html; products/mgaw-v1/index.html; products/mglb-v1/index.html; products/mgsp-v1/index.html; products/mgwi-v1/index.html
+assets/products/mgsp-v1-kit.jpg	247105	0252f57ce78f10141bcd3db6862eaf2ea5ef7695b50c7b586564dec048514d15	retained_referenced	_data/products/mgsp-v1.json; products/index.html; products/mgaw-v1/index.html; products/mglb-v1/index.html; products/mgsp-v1/index.html; products/mgwi-v1/index.html
+assets/products/mgwi-v1-1.jpg	216611	6075243146b745aa7aeb81548d72d4ad90658a6c5c18dfc66dab79d16a072e6e	retained_referenced	_data/products/mgwi-v1.json; products/index.html; products/mgaw-v1/index.html; products/mglb-v1/index.html; products/mgsp-v1/index.html; products/mgwi-v1/index.html
+assets/products/mgwi-v1-2.jpg	97816	d5ddf5e6e0c330ee53f26ab9d41edcb3cea18341178c58dbe269a4fbfff394f8	retained_referenced	_data/products/mgwi-v1.json; products/mgwi-v1/index.html
+assets/products/mgwi-v1-3.jpg	172783	67cebd976d17101c1c638c7e85575c628687eaf294bf24dc63338f9281041081	retained_referenced	_data/products/mgwi-v1.json; products/mgwi-v1/index.html
+assets/products/mgwi-v1-pcba.jpg	173721	21e474141709c44de8bcd50c23758bb51dc6be7f743b883c0abded003e2d8148	retained_referenced	_data/products/mgwi-v1.json; products/mgwi-v1/index.html
+assets/products/mgwi-v1-system.svg	3127	97fcbd7f00146f55e327d93dcbe20203dd69a3f3c2d3ee25163873b5acbdda96	retained_referenced	_data/products/mgwi-v1.json; products/mgwi-v1/index.html
+assets/products/mtsi-v1-cad-dark.jpg	30577	b745f62ffbb6ad36ea98addf34750ebb9cc6061842881cf1ecc792ec8b22269d	retained_referenced	_data/products/mtsi-v1.json; products/mtsi-v1/index.html
+assets/products/mtsi-v1-cad.jpg	79386	caeea6d2e990a6e63e91f4589bc373f27456789dbdc46bc20d6f827bb9e7f1e8	retained_referenced	_data/products/mtsi-v1.json; products/index.html; products/mesi-v1/index.html; products/modbus-reader/index.html; products/mtsi-v1/index.html
+assets/products/mtsi-v1-photo.jpg	126829	cea7147a9f0b3a70f8fa53183263ecfeacc071556f2a74c4902363dd7386154c	retained_referenced	_data/products/mtsi-v1.json; products/mtsi-v1/index.html
+company/brand/MEIKO_AUTOMATION_LOGO.png	130433	051680a7d72b3a22d166d22d2d45095a46afa55b7c9eccbd2765046612683a76	retained_referenced	products/mgaw-v1/catalogue/MEIKO-AUTOMATION_MGAW-V1_Catalogue_VI.html
+products/bipap/images/BiPAP_01.jpg	490658	f5d59c60afb7058c4c913899e91adb76e5ae273b4c0e9501deef1e117444b83a	retained_referenced	docs/homepage-image-provenance.md; products/bipap/index.html
+products/bipap/images/BiPAP_01.webp	291364	274ca0f1e574c0813c2aa6dc92d63734cc7a085b318b51b0f5e2fa5704953391	retained_referenced	scripts/build-site.mjs
+products/bipap/images/BiPAP_Full.png	2398207	76ec297fab0dac53ac6c9c1dc04381071868e35256649154e5673cca73a54f6a	removed_no_references	none
+products/mesi-v1/images/MESI-V1.webp	185168	e840232c1c4b3f8ece2ecc9b416a46d803f73dd4ffd43a647be2e4c97c6c12b5	removed_no_references	none
+products/mesi-v1/images/MESI-V1_Studio.png	1656407	33118c0317d18edfeba59eaebb338bf2db023ef20e65b2e64a822647ecd7ec8c	retained_referenced	_data/products/mesi-v1.json; assets/site-copy.mjs
+products/mesi-v1/images/MESI-V1_setup_factory.JPG	801356	736aca33efad2a4d96841a7540533f9da99bb03918745639899145cffd93e3c6	removed_no_references	none
+products/mesi-v1/images/MESI-V1_setup_factory_1.JPG	739798	bfb9144862222b31c258571e2f4311c9c1048fec8c5aade8a97ea9e6d3d08f1f	retained_referenced	_data/products/mesi-v1.json
+products/mesi-v1/images/Max_a_Use_my_actual_PCB_im.png	1961465	5a5d09299a8efe9e7e8b8cd695b4a4b043c7158ae68855a460b10e4eecfea70b	removed_no_references	none
+products/mesi-v1/images/Realistic_industrial_installation_scene_mesi-v1.png	1187939	a724657cfd5a66c7d386fa548241a17bcd77d722b6c9dcf577bb19a81f6f0d15	removed_no_references	none
+products/mesi-v1/images/Smart_Factory_visualization.jpeg	485507	6ad546acb614f20cbf0812171c7542f1d2dc0e4e827617ecc07733caf2cf88fd	removed_no_references	none
+products/mesi-v1/images/mesi-v1.jpg	539654	8b5ae3104eaf618b0fe762e2a85a3ed0176016553de7846dd121e6a3ae2fe884	retained_referenced	docs/homepage-image-provenance.md
+products/mesi-v1/images/mesi-v1_1.png	5874093	4f060e7fc11fc6ecd3eba7cd34bc60ea99aea640fa90849c6ae04d02e69672c6	retained_referenced	_data/products/mesi-v1.json
+products/mesi-v1/images/premium_industrial_product_hero_mesi-v1.jpeg	1328480	414f861143fab1baca483053d5a704c4dc1e1e1c11e4b67430e015feb3d1a9fe	removed_no_references	none
+products/mesi-v1/images/realistic_industrial_installation_scene_mesi-v1_alt.png	2285407	3d38573c01296cb8e1e0475e16f4f3e3c8a0b71fdce76fcc9cf626ff04c6335c	removed_no_references	none
+products/mgaw-v1/images/Industrial_IoT.png	1339757	3993784df998991284a9e7db9b74d0ee2fb035135bd2d936151d52e5d9ccadca	retained_referenced	products/mgaw-v1/catalogue/MEIKO-AUTOMATION_MGAW-V1_Catalogue_VI.html
+products/mgaw-v1/images/Industrial_IoT_1.png	1568759	e85c23a047a6908f9a2ca89d2ecf170582419ff0f1a28504a5bd0adeaef9bd8c	retained_referenced	assets/site-copy.mjs; products/mgaw-v1/catalogue/MEIKO-AUTOMATION_MGAW-V1_Catalogue_VI.html
+products/mgaw-v1/images/Industrial_IoT_2.png	4176031	a66dd228d0dd04cf0c09192061627fccf1a779cdbea977aece3555248f78f6fd	retained_referenced	products/mgaw-v1/catalogue/MEIKO-AUTOMATION_MGAW-V1_Catalogue_VI.html
+products/mgaw-v1/images/Industrial_IoT_3.png	2311809	6b7a1be8fa2922b55e58c8bb79814c2a901f8d4a4c4f6af2f72edf8f30b19706	retained_referenced	products/mgaw-v1/catalogue/MEIKO-AUTOMATION_MGAW-V1_Catalogue_VI.html
+products/mgaw-v1/images/Real_Application_Images.jpg	121585	3fdb47e593c10de5b43e2706d0514dda0e4f3ad52b969dd7643a87e0eda71dd0	retained_referenced	_data/products/mgaw-v1.json; docs/homepage-image-provenance.md; products/mgaw-v1/catalogue/MEIKO-AUTOMATION_MGAW-V1_Catalogue_VI.html
+products/mgaw-v1/mglb-v1/images/Product_Images_MGLB-V1.png	2172032	4e3c86b587ca193994a7bd73586dc6e2863364a1883c6678b6b87d28877e8a61	retained_referenced	_data/products/mgaw-v1.json; _data/products/mglb-v1.json
+products/mgaw-v1/mglb-v1/images/Render_MGLB-V1.jpeg	241650	9a01ffaf92c8f990fe340417d431b444577e2c290c81345097022f373e468d20	retained_referenced	_data/products/mglb-v1.json
+products/mgaw-v1/mgsp-v1/images/Product_Images_MGSP-V1.png	3031504	3b61ccfc6be86e576e8eb70403d5c14454495bf2e28c386285e516ddc9b43dfb	retained_referenced	_data/products/mgaw-v1.json; _data/products/mgsp-v1.json
+products/mgaw-v1/mgsp-v1/images/Render_Black_Product_Images_MGSP-V1.png	1429307	c99c8acc00e927c3cc7d8098f8e8ca7c64a8a15e467d989574041b7c46358d28	removed_no_references	none
+products/mgaw-v1/mgsp-v1/images/Render_LightGrey_Product_Images_MGSP-V1.png	1415659	c4a32078b6e7a6cee1d43ba3b9425e3a2ee4335e24417d701c24ce80fbde620e	retained_referenced	_data/products/mgsp-v1.json
+products/mgwi-v1/images/Industrial_IoT_gateway.jpeg	266337	e8545ccd0bd39af9dda889140cb230ad682a60c2205b6def9381b0b0c25bb20d	removed_no_references	none
+products/mgwi-v1/images/MGWI-V1_1.png	805679	b19ea80d51c67382bc6a42caeee1c2c3bc1860da7c8dc36f93eb800e939a8a7f	retained_referenced	_data/products/mgwi-v1.json
+products/mgwi-v1/images/MGWI-V1_2.png	615159	e87961b34e5e003325cfc840ae10b84f4a2382ec179c10746e80d2b4d2a619c8	retained_referenced	_data/products/mgwi-v1.json
+products/mgwi-v1/images/MGWI-V1_3.png	946266	5a195e5453e08b1fee0a0936b8b0d65fa2fe1b6b414eba45ed56c4e144703c14	retained_referenced	_data/products/mgwi-v1.json
+products/mgwi-v1/images/MGWI-V1_PCBA.png	4149547	54c8daa4c587a009e708b1c4cb32409468922b908505f0409bad678634c627c2	retained_referenced	_data/products/mgwi-v1.json; docs/homepage-image-provenance.md
+products/mgwi-v1/images/Render_LightGrey_Product_Images_MGWI-V1.png	287837	b37f5ea1993cf32243ec8a1a9796a2b8de1c92bbfe3500091af6c3f9b4b4e4d8	removed_no_references	none
+products/mgwi-v1/images/Setup_in_factory.jpg	313198	77538b0cd25706b9c7b630354e05974322ba67684081e6e2cd71150607c50219	retained_referenced	_data/products/mgwi-v1.json; docs/homepage-image-provenance.md
+products/mtsi-v1/images/MTSI-V1_3D_1.jpg	63583	4421a8c7788be9ff52d71e488a44e18571fc3c17155bff7a44b242b06d4b5f32	removed_no_references	none
+products/mtsi-v1/images/MTSI-V1_3D_2.jpg	43253	89f007d682b1e1eb07f8a12bf22174fbe00169bd70b04759f39c17fc9f246ee3	removed_no_references	none
+products/mtsi-v1/images/MTSI-V1_SanPham_IoT_Camera.jpg	373584	3d5a5d60549f87f04e2130d6e804a8b09276ac940daa1f833e42706d6869419a	removed_no_references	none
+products/mtsi-v1/images/MTSI-V1_SanPham_IoT_Camera_1.jpg	282861	8297ffa98193810d88932696cbd3311ed234bb5ab8e82529b0364006f787a648	removed_no_references	none
+products/tingbox/images/Bo_Tingbox_Loa_Thanh_Toan_MeikoAutomation.jpeg	3804193	5dcf19c6bd42be0cc66f79cd384d0b50f7ec7ead23b7891f4284320dcac9c347	removed_no_references	none
+products/tingbox/images/Bo_Tingbox_Loa_Thanh_Toan_MeikoAutomation_2.JPG	1554436	4c4799051db2dfe29f83c85fa6b4274b444db512f550c36deda5b4c130ea6f81	removed_no_references	none
+products/tingbox/images/Bo_Tingbox_Loa_Thanh_Toan_MeikoAutomation_2.webp	379672	c7b60f585b208abf792c6dbe6199cc9e40a1468ed3b0ec0b1a63bca389855adb	removed_no_references	none
+products/tingbox/images/tingboxpro_1.jpg	415800	e81263f4fafe11d599574177d6fc303fbaa58ea95b79fcdf1cd1f084d21adda5	retained_referenced	_data/products/tingbox.json
+products/tingbox/images/tingboxpro_1.webp	156370	b82f518818083ab908508ff4d615492f9c06d2293f7dea142e359b0ff35b5f2f	retained_referenced	scripts/build-site.mjs
+products/tingbox/images/tingboxpro_2.JPG	1554436	4c4799051db2dfe29f83c85fa6b4274b444db512f550c36deda5b4c130ea6f81	retained_referenced	_data/products/tingbox.json; docs/homepage-image-provenance.md
+products/tingbox/images/tingboxpro_2.webp	379672	c7b60f585b208abf792c6dbe6199cc9e40a1468ed3b0ec0b1a63bca389855adb	removed_no_references	none
+products/tool-jig/images/tool_jig.jpg	105298	196db8909dda88459bd80e0aabf9ee07b915647e9c7c797502199268815a2a41	retained_referenced	_data/products/tool-jig.json; docs/homepage-image-provenance.md
+products/tool-jig/images/tool_jig.webp	52622	aa5c861bc6d9b8404282421110449bc7d69bbc0512490003d81406c5f3ba6e50	retained_referenced	docs/homepage-image-provenance.md; scripts/build-site.mjs
